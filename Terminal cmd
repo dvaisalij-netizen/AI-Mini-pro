@@ -1,0 +1,12 @@
+mkdir langgraph-project
+cd langgraph-project
+python -m venv venv
+venv\Scripts\activate
+pip install langgraph langchain langchain-google-genai
+py app.py
+git init
+git add .
+git commit -m "Initial commit"
+git remote add origin GITHUB LINK
+git branch -M main
+git push -u origin main
